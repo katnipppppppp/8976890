@@ -1,0 +1,97 @@
+{
+  "id": [
+    {
+      "category": "fears",
+      "statement": ["Walking near the edge of the cliff, I feel the urge to jump.", 
+                    "Pressure to be successful is too much. If I just do nothing, there's nothing I'm missing out on because I won't be exposed to it.", 
+                    "Walking near the edge of the cliff, I feel the urge to jump.",
+                    "Pressure to be successful is too much. If I just do nothing, there's nothing I'm missing out on because I won't be exposed to it.",
+                    "Walking near the edge of the cliff, I feel the urge to jump.",
+                    "Walking near the edge of the cliff, I feel the urge to jump.",
+                    "Pressure to be successful is too much. If I just do nothing, there's nothing I'm missing out on because I won't be exposed to it.",
+                    "Pressure to be successful is too much. If I just do nothing, there's nothing I'm missing out on because I won't be exposed to it.",
+                    "Walking near the edge of the cliff, I feel the urge to jump."]
+    },
+    {
+      "category": "desires",
+      "statement": ["Why mate with one person when there's nothing stopping you to mate with anyone and everyone you come across?", 
+                    "What an expensive bag. Slash it, slashit, slashitslashitslashit.", 
+                    "Look at these important documents. Pen is my weapon of choice, and bold scribbles are my choice of delivery. 😏", 
+                    "Holding this perfectly untouched piece of blank paper, my fingers are itching to scrunch up its edges. Make. My. Mark.", 
+                    "So many people in my way oH MY GOD. Where's my chainsaw?", 
+                    "Want to run this knife across your skin just to feel the adrenaline rush.",
+                    "What a rush it is to just slam your foot on the accelerator and go at 250 km/h.", 
+                    "Walking on the footpath? BORING. Time to go car-hopping.", 
+                    "What's the fun in driving straight down between dotted lines? Let's go zig-zag!"]
+    },
+    {
+      "category": "violence",
+      "statement": ["Let me bite a chunk of this person off.", 
+                    "FREAKING RIP these stupid pants with the stuck zipper OFF!", 
+                    "FREAKING RIP these stupid pants with the stuck zipper OFF!", 
+                    "Let me bite a chunk of this person off.", 
+                    "Let me bite a chunk of this person off.",
+                    "FREAKING RIP these stupid pants with the stuck zipper OFF!",
+                    "Let me bite a chunk of this person off.",
+                    "Let me bite a chunk of this person off.",
+                    "FREAKING RIP these stupid pants with the stuck zipper OFF!"]
+    },
+    {
+      "category": "food & drink",
+      "statement": ["What a beatifully decorated cake. Let's smash it.", 
+                    "What a beatifully decorated cake. Let's smash it.", 
+                    "What a beatifully decorated cake. Let's smash it.", 
+                    "What a beatifully decorated cake. Let's smash it.",
+                    "What a beatifully decorated cake. Let's smash it.",
+                    "What a beatifully decorated cake. Let's smash it.",
+                    "What a beatifully decorated cake. Let's smash it.",
+                    "What a beatifully decorated cake. Let's smash it.",
+                    "What a beatifully decorated cake. Let's smash it."]
+    },
+    {
+      "category": "politics",
+      "statement": ["I want to go live with the wolves.", 
+                    "Life should be free for all, each man to himself. Survive or die.", 
+                    "I want to go live with the wolves.", 
+                    "I want to go live with the wolves.",
+                    "Life should be free for all, each man to himself. Survive or die.",
+                    "I want to go live with the wolves.",
+                    "Life should be free for all, each man to himself. Survive or die.",
+                    "I want to go live with the wolves.",
+                    "Life should be free for all, each man to himself. Survive or die."]
+    }
+  ],
+  
+  "superego": [
+    {
+      "category": "fears",
+      "statement": ["We are expected to fight for survival.", 
+                    "We should want to live.", 
+                    "", 
+                    "", 
+                    "", 
+                    "", 
+                    "", 
+                    "", 
+                    ""]
+    },
+    {
+      "category": "desires",
+      "statement": ["dance11", "math11", "freedom11", "independence11"]
+    },
+    {
+      "category": "violence",
+      "statement": ["roar11", "knife11"]
+    },
+    {
+      "category": "food & drink",
+      "statement": ["cake11", "avotoast11", "feta pasta11"]
+    },
+    {
+      "category": "politics",
+      "statement": ["We are expected to obey those in power.",
+                    "capitalism1", 
+                    "socialism1"]
+    }
+  ]
+}
